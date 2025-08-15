@@ -1,0 +1,34 @@
+<developer>
+    <nombre>Fernando</nombre>
+    <apellido>Cruz Farfan</apellido>
+    <edad>30</edad>
+    <ciudad>Lima</ciudad>
+    <esUsuarioActivo>true</esUsuarioActivo>
+    <esAdmin>false</esAdmin>
+    <talla>1.70</talla>
+    <colorFavorito>0xFFEECC</colorFavorito>
+    <Trabajo>
+        <puesto>Desarrollador</puesto>
+        <empresa>Tech Solutions</empresa>
+        <experiencia>5</experiencia>
+    </Trabajo>
+    <stack>JavaScript</stack>
+    <stack>Python</stack>
+    <stack>Java</stack>
+    <stack>DevOps</stack>
+    <sobreMi>
+        Me gusta desarrollar en mis ratos libres\nApunto siempre a ver nuevas tendencias
+    </sobreMi>
+    <noMeGusta>
+        Temperaturas muy friasLugares muy cerrados
+    </noMeGusta>
+    <hobbies>programar</hobbies>
+    <hobbies>leer</hobbies>
+    <hobbies>jugar</hobbies>
+    <hobbies>viajar</hobbies>
+    <mascotas>
+        <perro>nala</perro>
+        <gato>martin</gato>
+    </mascotas>
+    <demo xsi:nil="true"/>
+</developer>

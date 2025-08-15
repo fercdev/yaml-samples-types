@@ -88,3 +88,4 @@ persona2: { nombre: Carlos, edad: 35, ciudad: 'Madrid', activo: false, isAdmin: 
 
 # caso practico
 # datos personales en un archivo yaml (utlizando todos los tipos de valores existentes)
+# 2- Traspasar el yaml --> a formato XML y JSON

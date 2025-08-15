@@ -1,0 +1,27 @@
+developer:
+  nombre: Fernando
+  apellido: "Cruz\nFarfan"
+  edad: 30
+  ciudad: 'Lima'
+  esUsuarioActivo: true
+  esAdmin: false
+  talla: 1.70
+  colorFavorito: 0xFFEECC # hexa
+  Trabajo:
+    puesto: 'Desarrollador'
+    empresa: 'Tech Solutions'
+    experiencia: 5
+  stack:
+    - 'JavaScript'
+    - 'Python'
+    - 'Java'
+    - 'DevOps'
+  sobreMi: |
+    Me gusta desarrollar en mis ratos libres
+    Apunto siempre a ver nuevas tendencias
+  noMeGusta: >
+    Temperaturas muy frias
+    Lugares muy cerrados
+  hobbies: [programar, leer, jugar, viajar]
+  mascotas: { perro: 'nala', gato: 'martin'}
+  demo: null
